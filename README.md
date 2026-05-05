@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Whatbytes Store
 
-## Getting Started
+Frontend assignment project built with Next.js, Tailwind CSS, and client-side cart state.
 
-First, run the development server:
+## Deployment
+
+Deployment URL: TODO_ADD_VERCEL_URL
+
+## Features
+
+- Product listing with filters and search query params
+- Product detail pages with quantity controls
+- Cart page with quantity updates and removal
+- Cart state persisted in localStorage
+
+## Routes
+
+- / (product listing)
+- /product/[id] (product details)
+- /cart (shopping cart)
+
+## Setup
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Assets
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Add the provided images to the following paths:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- public/assets/avatar.png
+- public/assets/products/running-shoes.png
+- public/assets/products/wireless-headphones.png
+- public/assets/products/backpack.png
+- public/assets/products/smartwatch.png
+- public/assets/products/sunglasses.png
+- public/assets/products/digital-camera.png
+- public/assets/products/tshirt.png
+- public/assets/products/smartphone.png
