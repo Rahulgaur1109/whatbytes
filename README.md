@@ -4,7 +4,7 @@ Frontend assignment project built with Next.js, Tailwind CSS, and client-side ca
 
 ## Deployment
 
-Deployment URL: TODO_ADD_VERCEL_URL
+Deployment URL: whatbytes-zeta-rouge.vercel.app
 
 ## Features
 
